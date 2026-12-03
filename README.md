@@ -1,8 +1,8 @@
-# Pharmacy Performance Intelligence V41
+# Pharmacy Performance Intelligence V42 - Compact PDF
 
-Changes:
-- Supervisor final split corrected to 50% Operational + 50% Administrative.
-- Manager remains 40% Operational + 60% Administrative.
-- Added a small explanatory calculation table in Administrative Score.
-- Updated UI logic and embedded configuration so saved leadership profiles cannot force the wrong split.
-- PDF/Excel and final cards use the role-based split via the shared scoring profile logic.
+Changes from V41:
+- Removed the entire Work Activity Audit & Score Calculation page from employee PDF reports.
+- Compressed the monthly activity table to reduce wasted vertical space.
+- Limited pharmacy workload detail in PDF to the first 8 rows; full detail remains in Excel.
+- Moved the latest Administrative Evaluation entries onto the monthly/workload page when present.
+- Kept all scoring logic, roles, targets, evaluator mapping, and Excel exports unchanged.
