@@ -8,3 +8,6 @@
 - STAT target is a compliance percentage target; other targets are activity counts.
 - Target owner and last update are shown in employee views and exports where applicable.
 - PDF and Excel export buttons are preserved.
+
+
+V37 change: Manager final split corrected to 40% Operational + 60% Administrative across UI, scoring, PDF, and Excel outputs.
