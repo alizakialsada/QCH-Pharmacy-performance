@@ -1,13 +1,12 @@
-# Pharmacy Performance Intelligence V36 — Manager Targets
+# Pharmacy Performance Intelligence V38 — Leadership Contribution Clean
 
-- Admin controls KPI weights and operational/administrative split only.
-- Each employee target is owned by the direct manager in Employee Master (`reports_to`).
-- Manager Targets page only lists direct reports for the selected manager.
-- KPI achievement = Actual / Manager Target × 100, capped at 100%.
-- Missing target for any weighted KPI makes Operational Score pending; weights are never redistributed.
-- STAT target is a compliance percentage target; other targets are activity counts.
-- Target owner and last update are shown in employee views and exports where applicable.
-- PDF and Excel export buttons are preserved.
+Changes from V37:
+- Manager and Supervisor final split fixed at **40% Operational + 60% Administrative**.
+- Leadership cards and reports show contribution to the final score (e.g. 40/40 + 60/60 = 100/100) instead of presenting a 100% Operational achievement as 100 points of the final score.
+- Operational and Administrative achievement percentages remain visible as supporting detail.
+- Old saved Manager/Supervisor split values are overridden to 40/60 automatically.
+- Audit Corrections / ARIF audit panel removed from Admin for a cleaner management view; corrected STAT data remains applied.
+- PDF and Excel exports updated to show Operational/Administrative achievement, contribution, and share consistently.
+- Leadership final split fields are read-only; the direct manager can still control KPI weights and targets inside the Operational portion.
 
-
-V37 change: Manager final split corrected to 40% Operational + 60% Administrative across UI, scoring, PDF, and Excel outputs.
+- Manager Targets page now lets the direct manager set both KPI weights and targets for each direct report; KPI weights must total 100%.
