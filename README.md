@@ -1,8 +1,9 @@
-# Pharmacy Performance Intelligence V42 - Compact PDF
+V43 Annual Administrative Evaluation
 
-Changes from V41:
-- Removed the entire Work Activity Audit & Score Calculation page from employee PDF reports.
-- Compressed the monthly activity table to reduce wasted vertical space.
-- Limited pharmacy workload detail in PDF to the first 8 rows; full detail remains in Excel.
-- Moved the latest Administrative Evaluation entries onto the monthly/workload page when present.
-- Kept all scoring logic, roles, targets, evaluator mapping, and Excel exports unchanged.
+- Administrative evaluation is annual, not monthly.
+- One administrative score per employee per year.
+- Year selector includes the current calendar year automatically (2026 now; 2027 next year).
+- Saving a yearly score replaces any older monthly administrative entries for that same employee/year.
+- Operational monthly activity remains available for workload monitoring.
+- Supervisor = 50% Operational + 50% Administrative; Manager = 40% Operational + 60% Administrative.
+- PDF and Excel administrative sections show Year instead of Month.
