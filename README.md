@@ -1,8 +1,8 @@
-# Pharmacy Performance Intelligence V39 — Simple Administrative Score
+# Pharmacy Performance Intelligence V41
 
-- Manager/Supervisor administrative evaluation simplified to one direct percentage (0–100).
-- No criteria, internal weights, or 1–5 scoring.
-- Leadership final split remains 40% Operational + 60% Administrative.
-- Administrative contribution = Administrative Score × 60%.
-- Existing legacy administrative entries remain readable and are converted to percentages.
-- Employee PDF and Excel exports show the simplified administrative score.
+Changes:
+- Supervisor final split corrected to 50% Operational + 50% Administrative.
+- Manager remains 40% Operational + 60% Administrative.
+- Added a small explanatory calculation table in Administrative Score.
+- Updated UI logic and embedded configuration so saved leadership profiles cannot force the wrong split.
+- PDF/Excel and final cards use the role-based split via the shared scoring profile logic.
